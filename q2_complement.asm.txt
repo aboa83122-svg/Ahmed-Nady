@@ -1,0 +1,11 @@
+; Name: Ahmed Nady Korany
+; Student ID: 2025002750
+; Section:S5
+; Question: Q2
+
+LDA 2500H 
+CMA 
+STA 2501H 
+INR A 
+STA 2502H
+HLT
